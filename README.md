@@ -18,3 +18,7 @@ End-to-end data engineering project using Databricks, Delta Lake, and Medallion 
 - Delta Lake
 - SQL
 - Databricks AI/BI Dashboard
+
+
+## Dashboard
+![Retail Sales Dashboard](dashboard.png)
